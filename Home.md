@@ -3,7 +3,7 @@
 _## It's almost like we're real programmers_
 
 **Credit to:**
-James Chaffey
-Nathan Genikas
-Orest Bee
+James Chaffey,
+Nathan Genikas,
+Orest Bee,
 Shayne Tan
